@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* Lock the app size to the window to prevent scrolling chaos */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #0a0a0a;
+  color: white;
+}
+
+/* Make sure Konva canvas doesn't show a blue outline when clicked */
+.konvajs-content {
+  outline: none !important;
+}
+
+/* Sleek Dark Mode Scrollbar for the Timeline */
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #171717; 
+}
+::-webkit-scrollbar-thumb {
+  background: #404040; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #525252; 
+}
